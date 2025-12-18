@@ -37,5 +37,5 @@ module "argocd_prod_root" {
   source             = "./terraform_argocd_root_eks"
   eks_cluster_name   = "test"
   git_source_path    = "demo_prod/applications"
-  git_source_repoURL = "git@github.com:arfeoktistov/argocd1.git"
+  git_source_repoURL = "https://github.com/amixsol38-web/doc"
 }
